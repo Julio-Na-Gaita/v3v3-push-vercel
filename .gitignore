@@ -1,0 +1,6 @@
+# Nunca versionar credenciais
+serviceAccountKey.json
+*.pem
+*.p12
+.env
+.env.*
